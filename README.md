@@ -24,7 +24,7 @@
 
 ## `01 / THE DEVELOPER`
 
-I'm Dhairya, a Computer Science Engineering student specialising in Cyber Security, focused on Java Full-Stack Development.
+I'm Dhairya, a Computer Science Engineering student, focused on Java Full-Stack Development.
 
 I enjoy building applications from the ground up — designing backend architecture, developing REST APIs, managing databases and integrating secure authentication.
 
@@ -78,11 +78,11 @@ Java
 | **FRONTEND** | React.js · HTML5 · CSS3 · Tailwind CSS |
 | **DATABASES** | MySQL · PostgreSQL · H2 |
 | **SECURITY** | JWT · BCrypt · RSA · AES · ECDSA |
-| **TOOLS & DEVOPS** | Git · GitHub · Maven · Docker · VS Code |
+| **TOOLS & DEVOPS** | Git · GitHub · Maven · Docker · IntelliJ IDEA · VS Code |
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,js,ts,html,css,tailwind,mysql,postgres,docker,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,js,ts,html,css,tailwind,mysql,postgres,docker,git,github,idea,vscode" />
 
 </div>
 
@@ -197,9 +197,13 @@ An offline payment simulation exploring secure transactions without internet con
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=DhairyaZala&theme=transparent&hide_border=true&background=080B18&ring=00E5FF&fire=BD7CFF&currStreakLabel=00E5FF&sideLabels=DCE7F5&dates=8292A8" />
+### LEETCODE PERFORMANCE
+
+<img width="75%" src="https://leetcard.jacoblin.cool/Dhairyasinh_zala?theme=dark&font=JetBrains%20Mono&ext=contest" />
 
 <br/><br/>
+
+### CONTRIBUTION ACTIVITY
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DhairyaZala&bg_color=080B18&color=00E5FF&line=BD7CFF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
 
