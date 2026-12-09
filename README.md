@@ -187,7 +187,7 @@ An offline payment simulation exploring secure transactions without internet con
 
 ---
 
-## `05 / GITHUB ANALYTICS`
+## `05 / LeadCode`
 
 <div align="center">
 
